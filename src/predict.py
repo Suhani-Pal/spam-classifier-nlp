@@ -2,7 +2,8 @@ import os
 import joblib
 from src.preprocess import clean_text
 
-def predict_email(email_text: str, artifacts_dir: str = "artifacts") -> dict:
+
+def predict_email(email_text: str, artifacts_dir: str = ".") -> dict:
     """Loads saved artifacts and predicts whether a given email text is Spam or Ham."""
     vec_path = os.path.join(artifacts_dir, "vectorizer.joblib")
     model_path = os.path.join(artifacts_dir, "model.joblib")
